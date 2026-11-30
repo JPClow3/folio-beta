@@ -2,14 +2,14 @@
 
 A local-first book and comic reader. This repository distributes beta binaries and collects feedback. Application source is maintained privately.
 
-## Download beta 0.1.0-beta.7
+## Download beta 0.1.0-beta.8
 
-- [Windows x64 portable app](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.7/Folio-0.1.0-beta.7-windows-x64.exe)
-- [Android ARM64 APK — most phones](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.7/Folio-0.1.0-beta.7-android-arm64-debug.apk)
-- [Android x86_64 APK — emulator](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.7/Folio-0.1.0-beta.7-android-x86_64-debug.apk)
-- [Linux x64 .deb](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.7/Folio-0.1.0-beta.7-linux-amd64.deb)
-- [Linux x64 AppImage](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.7/Folio-0.1.0-beta.7-linux-amd64.AppImage)
-- [SHA-256 checksums](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.7/SHA256SUMS.txt) · [Build manifest](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.7/manifest.json)
+- [Windows x64 portable app](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.8/Folio-0.1.0-beta.8-windows-x64.exe)
+- [Android ARM64 APK — most phones](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.8/Folio-0.1.0-beta.8-android-arm64-debug.apk)
+- [Android x86_64 APK — emulator](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.8/Folio-0.1.0-beta.8-android-x86_64-debug.apk)
+- [Linux x64 .deb](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.8/Folio-0.1.0-beta.8-linux-amd64.deb)
+- [Linux x64 AppImage](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.8/Folio-0.1.0-beta.8-linux-amd64.AppImage)
+- [SHA-256 checksums](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.8/SHA256SUMS.txt) · [Build manifest](https://github.com/JPClow3/folio-beta/releases/download/v0.1.0-beta.8/manifest.json)
 
 Windows needs WebView2; the portable executable is unsigned. Android APKs are debug signed for sideloading and require Android 7 or later. They use a separate Folio Beta identity and library, so your existing Folio installation is not replaced. Export/import a Folio backup if you want to transfer a library.
 
@@ -17,11 +17,11 @@ Linux packages are unsigned WebKitGTK builds (.deb and AppImage) for amd64. Inst
 
 Validation of these exact downloads:
 
-- Folio-0.1.0-beta.7-android-arm64-debug.apk: ARM64 build, ABI, signature and embedded asset checks only; no physical phone runtime.
-- Folio-0.1.0-beta.7-android-x86_64-debug.apk: android: exact-package runtime checks passed.
-- Folio-0.1.0-beta.7-linux-amd64.AppImage: linux: AppImage launch, embedded asset hashes, sample EPUB reading and cold restart on CachyOS.
-- Folio-0.1.0-beta.7-linux-amd64.deb: Package integrity checks; runtime unverified for this exact download.
-- Folio-0.1.0-beta.7-windows-x64.exe: windows: exact-package runtime checks passed.
+- Folio-0.1.0-beta.8-android-arm64-debug.apk: ARM64 build, ABI, signature and embedded asset checks only; no physical phone runtime.
+- Folio-0.1.0-beta.8-android-x86_64-debug.apk: android: exact-package runtime checks passed.
+- Folio-0.1.0-beta.8-linux-amd64.AppImage: linux: AppImage launch, embedded asset hashes, sample EPUB reading and cold restart on CachyOS.
+- Folio-0.1.0-beta.8-linux-amd64.deb: Package integrity checks; runtime unverified for this exact download.
+- Folio-0.1.0-beta.8-windows-x64.exe: windows: exact-package runtime checks passed.
 
 iOS builds/widgets remain unverified (no Mac available). Physical Android acceptance, store distribution, Windows signing and store purchases remain outside this beta's validation.
 
@@ -39,4 +39,4 @@ Turning reports off cancels pending sends and clears saved crash markers. Alread
 
 The beta feedback form asks which sync option you actually use. All existing backends remain available while feedback is collected; none is being removed based on guesses.
 
-Source commit: `9d36cf5847ce3d7b83792ae9fbd6eb6c775a0783`. Build: `0.1.0-beta.7.9d36cf5847ce` · Offline shell: `fadc750e0d63c1608e277bed`.
+Source commit: `af09188e4924ceedca47d10856167f8eeb42c2ac`. Build: `0.1.0-beta.8.af09188e4924` · Offline shell: `0925a128d4724a0fc651750b`.

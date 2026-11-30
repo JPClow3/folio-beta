@@ -1,0 +1,47 @@
+{
+  "version": "0.1.0-beta.8",
+  "sourceCommit": "af09188e4924ceedca47d10856167f8eeb42c2ac",
+  "launchScope": "local-reader-payments-and-cloud",
+  "features": {
+    "cloud": true,
+    "webPayments": true,
+    "nativeStorePurchases": false
+  },
+  "physicalArm64Runtime": "pending",
+  "build": "0.1.0-beta.8.af09188e4924",
+  "offlineVersion": "0925a128d4724a0fc651750b",
+  "applicationId": "app.folio.reader.beta",
+  "date": "2026-11-30",
+  "files": [
+    {
+      "name": "Folio-0.1.0-beta.8-android-arm64-debug.apk",
+      "bytes": 49862765,
+      "sha256": "8180a2ab7938a36f2b8873fc2a4e1cd0580b4703b20a2d2257bf8aa6b7133df3",
+      "runtimeEvidence": "ARM64 build, ABI, signature and embedded asset checks only; no physical phone runtime"
+    },
+    {
+      "name": "Folio-0.1.0-beta.8-android-x86_64-debug.apk",
+      "bytes": 49456202,
+      "sha256": "c460f28121b3968c02bdb433c6bb27307958bb2420b763e93c4656c238d937cf",
+      "runtimeEvidence": "android: exact-package runtime checks passed"
+    },
+    {
+      "name": "Folio-0.1.0-beta.8-linux-amd64.AppImage",
+      "bytes": 87931384,
+      "sha256": "96038e3b154ab52aff48751b7129318db79677c4999cfce5ba2f6556eb1ed2ea",
+      "runtimeEvidence": "linux: AppImage launch, embedded asset hashes, sample EPUB reading and cold restart on CachyOS"
+    },
+    {
+      "name": "Folio-0.1.0-beta.8-linux-amd64.deb",
+      "bytes": 9835420,
+      "sha256": "57d834214d7508b3aead4d1d93560241270f4d33d815261cef4fabeba9502f04",
+      "runtimeEvidence": "Package integrity checks; runtime unverified for this exact download"
+    },
+    {
+      "name": "Folio-0.1.0-beta.8-windows-x64.exe",
+      "bytes": 18693120,
+      "sha256": "e6ad96edd7656bbcde48aae976c92e3314d8c4a7c1d01bb6cdb03727aa434549",
+      "runtimeEvidence": "windows: exact-package runtime checks passed"
+    }
+  ]
+}

@@ -6,7 +6,7 @@ body:
     id: build
     attributes:
       label: Beta version / build
-      placeholder: 0.1.0-beta.7.9d36cf5847ce
+      placeholder: 0.1.0-beta.8.af09188e4924
     validations:
       required: true
   - type: input
